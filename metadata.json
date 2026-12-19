@@ -1,0 +1,6 @@
+{
+  "name": "Ганц — AI & Соло Бизнес Клуб",
+  "description": "Ганц хүний багаар AI систем, контент үйлдвэрлэл, борлуулалтын автоматжуулалт бүтээх Skool нийгэмлэг.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 
-// Always starts at 6 days, 11 hours, 37 minutes, 00 seconds on every visit
-const INITIAL_SECONDS = (6 * 86400) + (11 * 3600) + (37 * 60);
+// Always starts at 6 days, 11 hours, 37 minutes, 30 seconds on every visit
+const INITIAL_SECONDS = (6 * 86400) + (11 * 3600) + (37 * 60) + 30;
 
 interface TimeLeft {
   days: number;

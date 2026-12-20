@@ -38,6 +38,7 @@ export interface PricingTier {
   emoji: string;
   name: string;
   subtitle: string;
+  originalMonthlyPrice?: number;
   monthlyPrice: number;
   originalYearlyPrice?: number;
   yearlyTotal: number;
@@ -166,7 +167,9 @@ export const PRICING_TIERS: PricingTier[] = [
     emoji: '🛠️',
     name: 'Стандарт',
     subtitle: 'Бүх үндсэн модуль, системүүдийг бие даан эзэмших багц',
+    originalMonthlyPrice: 99,
     monthlyPrice: 79,
+    discountPercent: 20,
     yearlyTotal: 948,
     ctaLabel: 'Skool-д нэгдэх',
     features: [
@@ -182,7 +185,9 @@ export const PRICING_TIERS: PricingTier[] = [
     emoji: '⚡',
     name: 'Премиум',
     subtitle: 'Шууд дэмжлэг, 30 хоногийн Sprint, бүрэн хандалттай багц',
+    originalMonthlyPrice: 116,
     monthlyPrice: 99,
+    discountPercent: 15,
     yearlyTotal: 1188,
     recommended: true,
     ctaLabel: 'Премиум эрхээр нэгдэх',

@@ -121,6 +121,18 @@ export function MembershipSection({
                           </span>
                         </div>
                       )}
+                      {!isYearlyOnly && tier.originalMonthlyPrice && (
+                        <div className="flex items-baseline gap-2 mb-1.5 text-[14px]">
+                          <span className="font-mono tabular-nums text-[#9EA3AE] line-through">
+                            ${tier.originalMonthlyPrice}
+                          </span>
+                          <span className="text-[#60A5FA] font-medium">
+                            {tier.discountPercent}% хямдарч $
+                            {tier.originalMonthlyPrice - tier.monthlyPrice}{' '}
+                            хэмнэнэ
+                          </span>
+                        </div>
+                      )}
                       <div className="flex items-baseline gap-2">
                         <span className="font-mono tabular-nums text-[40px] font-medium tracking-tight leading-none text-white">
                           {displayPrice}

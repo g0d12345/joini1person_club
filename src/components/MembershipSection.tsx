@@ -61,7 +61,7 @@ export function MembershipSection({
                   : 'text-[#111214] hover:text-[#1D4ED8]'
               }`}
             >
-              🔥 Жилийн · 50% хэмнэнэ
+              🔥 Жилийн · 42% хэмнэнэ
             </button>
           </div>
         </div>
@@ -141,6 +141,9 @@ export function MembershipSection({
                           {priceUnit}
                         </span>
                       </div>
+                      <p className="mt-1.5 font-mono tabular-nums text-[12px] text-[#9EA3AE]">
+                        ({tier.mntLabel})
+                      </p>
                       <p className="mt-2 text-[13px] text-[#A4A8B3]">
                         {isYearlyOnly
                           ? `Сард ердөө $${tier.monthlyPrice} төлөхтэй тэнцэнэ`
@@ -183,7 +186,7 @@ export function MembershipSection({
               <div className="lg:col-span-5 p-7 md:p-10 bg-[#111214] text-[#F5F5F2] flex flex-col justify-between gap-8">
                 <div>
                   <p className="text-[13px] font-medium text-[#60A5FA]">
-                    👑 Жилийн тусгай санал · 50% хямдарсан
+                    👑 Жилийн тусгай санал · 42% хямдарсан
                   </p>
                   <h3 className="mt-3 font-display text-2xl md:text-3xl font-bold text-white tracking-tight">
                     VIP Жилийн эрх
@@ -191,13 +194,16 @@ export function MembershipSection({
 
                   <div className="mt-6 flex items-baseline gap-3">
                     <span className="font-mono tabular-nums text-2xl text-[#9EA3AE] line-through">
-                      $1,392
+                      $1,200
                     </span>
                     <span className="font-mono tabular-nums text-[44px] font-medium text-white leading-none">
                       $696
                     </span>
                     <span className="text-sm text-[#A4A8B3]">/ жил</span>
                   </div>
+                  <p className="mt-2 font-mono tabular-nums text-[12.5px] text-[#9EA3AE]">
+                    ({vipTier.mntLabel})
+                  </p>
 
                   <p className="mt-3 text-[15px] leading-[1.65] text-[#C9CDD6]">
                     Одоо <strong className="text-white">$696</strong>-аар нэг
@@ -293,8 +299,9 @@ export function MembershipSection({
         )}
 
         <p className="mt-6 text-[13px] text-[#555860]">
-          Бүх төлбөр Skool платформоор дамжин аюулгүй хийгдэнэ. Товч дээр
-          дарахад шууд албан ёсны Skool хуудас руу шилжинэ.
+          Бүх төлбөр Skool платформоор дамжин USD-ээр аюулгүй хийгдэнэ.
+          Төгрөгийн дүн ойролцоо (~3,635₮/USD) бөгөөд банкны ханшнаас хамаарч
+          бага зэрэг зөрнө.
         </p>
       </div>
     </section>

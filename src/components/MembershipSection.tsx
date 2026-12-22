@@ -222,7 +222,7 @@ export function MembershipSection({
                     <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                   </a>
                   <p className="mt-3 text-[12px] text-[#9EA3AE]">
-                    💰 Premium жилийн үнээс ($1,392) шууд $696 хэмнэнэ.
+                    ⏳ 12.24-ний 23:59-өөс хойш VIP үнэ буцаад $1,200 болно.
                     Skool-оор шууд нээгдэнэ.
                   </p>
                 </div>

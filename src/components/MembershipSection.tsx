@@ -61,7 +61,7 @@ export function MembershipSection({
                   : 'text-[#111214] hover:text-[#1D4ED8]'
               }`}
             >
-              🔥 Жилийн · 25% хэмнэнэ
+              🔥 Жилийн · 50% хэмнэнэ
             </button>
           </div>
         </div>
@@ -183,7 +183,7 @@ export function MembershipSection({
               <div className="lg:col-span-5 p-7 md:p-10 bg-[#111214] text-[#F5F5F2] flex flex-col justify-between gap-8">
                 <div>
                   <p className="text-[13px] font-medium text-[#60A5FA]">
-                    👑 Жилийн тусгай санал · 25% хямдарсан
+                    👑 Жилийн тусгай санал · 50% хямдарсан
                   </p>
                   <h3 className="mt-3 font-display text-2xl md:text-3xl font-bold text-white tracking-tight">
                     VIP Жилийн эрх
@@ -191,24 +191,22 @@ export function MembershipSection({
 
                   <div className="mt-6 flex items-baseline gap-3">
                     <span className="font-mono tabular-nums text-2xl text-[#9EA3AE] line-through">
-                      $1,200
+                      $1,392
                     </span>
                     <span className="font-mono tabular-nums text-[44px] font-medium text-white leading-none">
-                      $900
+                      $696
                     </span>
                     <span className="text-sm text-[#A4A8B3]">/ жил</span>
                   </div>
 
                   <p className="mt-3 text-[15px] leading-[1.65] text-[#C9CDD6]">
-                    Одоо <strong className="text-white">$900</strong>-аар нэг
+                    Одоо <strong className="text-white">$696</strong>-аар нэг
                     удаа нэгдвэл сар бүр{' '}
+                    <span className="line-through text-[#9EA3AE]">$116</span> ч
+                    биш,{' '}
                     <span className="line-through text-[#9EA3AE]">$99</span> ч
-                    биш,{' '}
-                    <span className="line-through text-[#9EA3AE]">$79</span> ч
-                    биш,{' '}
-                    <span className="line-through text-[#9EA3AE]">$100</span> ч
                     биш — сард ердөө{' '}
-                    <strong className="text-white">$75</strong> төлж байгаатай
+                    <strong className="text-white">$58</strong> төлж байгаатай
                     тэнцэнэ.
                   </p>
                 </div>
@@ -220,11 +218,12 @@ export function MembershipSection({
                     rel="noopener noreferrer"
                     className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 text-sm font-medium text-white bg-[#1D4ED8] hover:bg-[#1E40AF] transition-colors rounded-sm whitespace-nowrap min-h-[48px]"
                   >
-                    <span>$900-аар жилийн эрх авах</span>
+                    <span>$696-аар жилийн эрх авах</span>
                     <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                   </a>
                   <p className="mt-3 text-[12px] text-[#9EA3AE]">
-                    💰 $1,200 үнээс шууд $300 хэмнэнэ. Skool-оор шууд нээгдэнэ.
+                    💰 Premium жилийн үнээс ($1,392) шууд $696 хэмнэнэ.
+                    Skool-оор шууд нээгдэнэ.
                   </p>
                 </div>
               </div>
@@ -232,7 +231,7 @@ export function MembershipSection({
               <div className="lg:col-span-7 p-7 md:p-10 flex flex-col justify-between gap-8">
                 <div>
                   <h4 className="font-display text-lg font-bold text-[#111214]">
-                    $1,200 → $900 болсон нь танд ямар ашигтай вэ?
+                    $696 / жил болсон нь танд ямар ашигтай вэ?
                   </h4>
                   <p className="mt-1.5 text-sm text-[#555860]">
                     12 сарын нийт төлбөрөөс бодож харьцуулсан бодит тооцоо:

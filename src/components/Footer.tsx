@@ -1,7 +1,11 @@
 import { ArrowUpRight } from 'lucide-react';
 import { SKOOL_AFFILIATE_URL } from '../data/clubData';
 
-export function Footer() {
+interface FooterProps {
+  onOpenPosters?: () => void;
+}
+
+export function Footer({ onOpenPosters }: FooterProps) {
   return (
     <footer className="bg-[#F5F5F2]">
       <div className="max-w-[1200px] mx-auto px-5 md:px-8 pt-14 pb-10">
@@ -53,6 +57,18 @@ export function Footer() {
         </div>
 
         <div className="flex flex-wrap items-center gap-4">
+          {onOpenPosters && (
+            <>
+              <button
+                type="button"
+                onClick={onOpenPosters}
+                className="text-[#1D4ED8] font-medium hover:underline cursor-pointer"
+              >
+                Story Posters (6)
+              </button>
+              <span aria-hidden="true">·</span>
+            </>
+          )}
           <a
             href={SKOOL_AFFILIATE_URL}
             target="_blank"

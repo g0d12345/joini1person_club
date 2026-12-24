@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 
-// Real deadline: December 24, 2026 at 23:59:59 Ulaanbaatar time (UTC+8)
-const DEADLINE_MS = Date.parse('2026-12-24T23:59:59+08:00');
+// Real deadline: December 25, 2026 at 23:59:59 Ulaanbaatar time (UTC+8)
+const DEADLINE_MS = Date.parse('2026-12-25T23:59:59+08:00');
 
 interface TimeLeft {
   days: number;
@@ -56,7 +56,7 @@ export function PromoCountdownBar() {
       <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-2.5 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-5">
         {timeLeft.expired ? (
           <p className="text-[13px] sm:text-sm font-medium text-[#E5E7EB] text-center">
-            12.24-ний 23:59-ийн VIP $696 хямдралын хугацаа дууссан байна.
+            12.25-ний 23:59-ийн VIP $696 хямдралын хугацаа дууссан байна.
           </p>
         ) : (
           <>
@@ -65,7 +65,7 @@ export function PromoCountdownBar() {
                 🔥
               </span>
               <span>
-                <strong className="text-white">12.24-ний 23:59</strong> хүртэл
+                <strong className="text-white">12.25-ний 23:59</strong> хүртэл
                 VIP <strong className="text-white">$696</strong>{' '}
                 <span className="text-[#9EA3AE]">(дараа нь $1,200)</span>:
               </span>
